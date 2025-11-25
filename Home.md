@@ -3,7 +3,7 @@
 An interactive Thai consonant learning app that runs on `localhost` with:
 
 - Java + Spark server
-- HTML/CSS/JavaScript frontend
+- HTML/CSS/JavaScript/Java frontend
 - Login page (demo user: `alice` / `secret`)
 - Flashcard interface that shows random Thai consonants from the backend
 
